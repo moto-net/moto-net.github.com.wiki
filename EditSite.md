@@ -10,6 +10,6 @@
 
         $ jekyll --server --auto
 
-4. 記事を書く
+4. ソースを修正する
 5. ブラウザで[http://localhost:4000/](http://localhost:4000/)を開き確認
 6. コミットし、pushする
