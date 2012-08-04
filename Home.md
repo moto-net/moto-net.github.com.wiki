@@ -1,2 +1,2 @@
 Welcome to the moto-net.github.com wiki!
-* [PostArticle](https://github.com/moto-net/moto-net.github.com/wiki/PostArticle) 記事の投稿の仕方
+* [EditSite](https://github.com/moto-net/moto-net.github.com/wiki/EditSite) サイト編集の仕方
