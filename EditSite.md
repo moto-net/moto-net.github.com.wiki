@@ -1,4 +1,4 @@
-1. jekyllをインストール
+1. jekyllをインストール (Rubyが必要です)
 
         $ gem install jekyll
 
