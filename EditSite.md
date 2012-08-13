@@ -1,6 +1,6 @@
 1. jekyllをインストール (Rubyが必要です)
 
-        $ gem install jekyll
+        $ gem install jekyll rdiscount
 
 2. リポジトリへの更新アクセス権限がある場合
 
