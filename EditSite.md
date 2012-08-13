@@ -8,7 +8,7 @@
 
 3. jekyllをサーバモードで起動
 
-        $ jekyll --server --auto
+        $ jekyll --server --auto --rdiscount
 
 4. ソースを修正する
 5. ブラウザで[http://localhost:4000/](http://localhost:4000/)を開き確認
