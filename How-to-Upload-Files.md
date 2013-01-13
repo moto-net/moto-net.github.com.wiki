@@ -2,10 +2,12 @@
 <a href="https://github.com/blog/1302-goodbye-uploads">Goodbye, Uploads · GitHub Blog</a>
 
 そのため新たなファイルのアップロード先、専用のリポジトリを moto-net 内に設けました。  
-<a href="https://github.com/moto-net/Downloads">moto-net/Downloads · GitHub</a>
+↓  
+**アップロード先が 『 Dropbox 』 に変更となりました**
 
-以降、こちらのリポジトリにブログ用の画像などをアップするようお願いします。  
+アカウント取得後、適当にメンバーへその旨を報告してください。moto-net専用フォルダを共有可能になります。  
+以降、Dropboxへブログ用の画像などをアップするようお願いします。  
 合わせて、以前は個人個人でバラバラであったファイル名の付け方も統一したく思います。  
-詳しくはあちら（ Downloads ）リポジトリのWikiをご参照ください。
+詳しくは[こちら](https://github.com/moto-net/moto-net.github.com/wiki/Naming-rules)をご参照ください。
 
 尚、今までにアップロードしているファイルへのリンクは切れないため、変更前のファイルを改めて上げ直す必要はありません。
