@@ -1,6 +1,6 @@
 1. jekyllをインストール (Rubyが必要です)
 ```bash
-$ [sudo] gem install jekyll rdiscount
+$ [sudo] gem install jekyll redcarpet
 ```
 2. リポジトリへの更新アクセス権限がある場合
 ```bash
