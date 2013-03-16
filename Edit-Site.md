@@ -7,7 +7,7 @@ Ubuntu、Debainでは
 ```bash
 $ sudo apt-get install python-pygments
 ```
-ほかのOSでは[Install · mojombo/jekyll Wiki](https://github.com/mojombo/jekyll/wiki/Install)を参考にしてください
+ほかのOSでは[こちら](https://github.com/mojombo/jekyll/wiki/Install#pygments-installation)を参照
 3. リポジトリへの更新アクセス権限がある場合
 ```bash
 $ git clone git@github.com:moto-net/moto-net.github.com.git
