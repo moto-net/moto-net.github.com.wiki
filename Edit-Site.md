@@ -12,7 +12,7 @@ $ sudo apt-get install python-pygments
 ```bash
 $ git clone git@github.com:moto-net/moto-net.github.com.git
 ```
-4. jekyllをサーバモードで起動  
+4. jekyllをサーバーモードで起動  
 ```bash
 $ jekyll serve --watch
 ```
